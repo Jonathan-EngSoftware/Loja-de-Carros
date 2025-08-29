@@ -1,0 +1,58 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja de Carros API</title>
+    <link rel="stylesheet" href="Css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Nossa Loja de Carros</h1>
+
+        <div class="info-usuario">
+            <span>Bem-vindo(a), <strong id="nomeUsuarioLogado"></strong>!</span>
+            <button id="btnLogout" class="btn-remover">Sair</button>
+        </div>
+
+        <div class="secao">
+            <h2>Buscar Carros</h2>
+            <div class="form-busca">
+                <input type="text" id="inputBuscaModelo" placeholder="Digite o modelo do carro...">
+                <button id="btnBuscar">Buscar</button>
+            </div>
+            <table id="tabelaCarros">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Modelo</th>
+                        <th>Ano</th>
+                        <th>Preço</th>
+                        <th>Ação</th>
+                    </tr>
+                </thead>
+                <tbody id="corpoTabelaCarros">
+                </tbody>
+            </table>
+        </div>
+
+        <div id="painelAdmin" class="secao admin-secao" style="display: none;">
+            <h2>Painel do Administrador</h2>
+            <hr>
+            <h3>Cadastrar Novo Carro</h3>
+            <a href="cadastrar-carro.html" class="btn-link">Cadastrar Novo Carro</a>
+            <hr>
+            <h3>Gerenciar Usuários</h3>
+            <a href="cadastrar-usuario.html" class="btn-link">Cadastrar Novo Vendedor</a>
+            <br />
+            
+            <form id="formAdicionarCarro">
+            </form>
+        </div>
+
+    </div>
+
+    <script src="Js/app.js"></script>
+</body>
+</html>
